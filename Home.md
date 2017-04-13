@@ -7,7 +7,7 @@ OHcli.py can be used stand alone without the server script. Any OH compatible co
 Especially for smooth openhab integration OHsentinel can also register to openhome devices and forward status variables to configured openhab items. 
 
 ## OHcli
-OHcli is a python program that offers several operating modes:
+[OHcli](https://github.com/humarf/OHsentinel/wiki/OHcli#ohcli) is a python program that offers several operating modes:
 
 **command**: sends a command to a specified openhome device. It may send arguments and fetch openhome responses to gather required status information from the device. There are some "custom" commands defines to make interaction with openhome devices easier.
 
