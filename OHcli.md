@@ -1,5 +1,5 @@
 # OHcli
-## Summary
+## summary
 OHcli.py provides a command line interface to openhome devices. It has four operating modes described in detail in the following chapters.
 ## general parameters
 OHsentinel comes with a customizable logging facility. This is done by specifying parameters `-l`, `--log` and `--loglevel`.
