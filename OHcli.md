@@ -16,7 +16,8 @@ Default loglevel is `warning` for OHcli.py. Can be modified by specifing `--logl
 Command mode allows to issue a command to an openhome device. Synopsis is as follows:
 
 ```
-OHcli.py [-l {file,screen,syslog,systemd}] [--loglevel {debug,info,warning,error,critical}]
+OHcli.py [-l {file,screen,syslog,systemd}] 
+    [--loglevel {debug,info,warning,error,critical}]
     command (-u UUID | -n NAME) [-t {product,sender}]
     {Info,Playlist,Product,Radio,Receiver,Time,Volume,Sender,Custom}
     -c COMMAND [-i [INPUT [INPUT ...]]] [-o [OUTPUT [OUTPUT ...]]]
