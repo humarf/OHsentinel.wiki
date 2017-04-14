@@ -1,5 +1,5 @@
 # OHsentinel
-## Introduction
+## introduction
 OHsentinel consists of two parts. A command line interface to openhome devices (OHcli.py) and a server script (OHsentinel.py). It is programmed in python. All xml related transformations are done in xsl using lxml library.
 
 OHcli.py can be used stand alone without the server script. Any OH compatible command can be issued to an openhome device. When using OHcli stand alone upnp initialization must be performed every time. To make this faster OHcli can also send commands to OHsentinel.
