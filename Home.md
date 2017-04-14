@@ -19,7 +19,7 @@ Both python programs read configuration from [OHsentinel.conf](https://github.co
 
 **remote**: receives command strings (same syntax as in command mode) and forwards the string to OHsentinel. This makes execution of the command much faster because initial search and UPNP device dialog is already done by OHsentinel. 
 ## OHsentinel
-OHsentinel is a multi threaded python script that searches for predefined openhome devices. It can register to the UPNP event mechanism of these devices. If a state variable changes this can be forwarded to an openhab item using openhabs RESTful API. This provides a smooth and gapless integration of openhome devices to openhab.
+[OHsentinel](https://github.com/humarf/OHsentinel/wiki/OHsentinel) is a multi threaded python script that searches for predefined openhome devices. It can register to the UPNP event mechanism of these devices. If a state variable changes this can be forwarded to an openhab item using openhabs RESTful API. This provides a smooth and gapless integration of openhome devices to openhab.
 
 OHsentinel is also able to receive commands from OHcli and forward them to a configured openhome device. This speeds up command execution.
 
