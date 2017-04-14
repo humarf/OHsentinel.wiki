@@ -7,7 +7,10 @@ OHcli.py can be used stand alone without the server script. Any OH compatible co
 Especially for smooth openhab integration OHsentinel can also register to openhome devices and forward status variables to configured openhab items. 
 
 Both python programs read configuration from [OHsentinel.conf](https://github.com/humarf/OHsentinel/wiki/OHsentinel.conf).
+## installation
+OHsentinel comes without an installation script. Files need to be copied manually. You could also run it directly from cloned git repository - in this case just `/etc/OHsentinel.conf` needs to be created.
 
+Copy `OHcli.py` and `OHsentinel.py` to `/usr/local/bin` or `/usr/bin`. Create `/etc/OHsentinel.conf`. `OHsentinel-dist.conf` can be used as template. Copy `OHcommons.py`, `OHcustoms.py`, `OHserver.py` and `OHssdp.py` to `/usr/local/share/OHsentinel` or `/usr/share/OHsentinel`. Location of xml and xsl files can be defined in `OHsentinel.conf`. I recommend to copy the folders `xml` and `xsl` either to `/usr/local/share/OHsentinel` or `/usr/share/OHsentinel`.
 ## OHcli
 [OHcli](https://github.com/humarf/OHsentinel/wiki/OHcli#ohcli) is a python program that offers several operating modes:
 
