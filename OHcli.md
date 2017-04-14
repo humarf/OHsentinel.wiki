@@ -25,7 +25,7 @@ OHcli.py [-l {file,screen,syslog,systemd}] [--loglevel {debug,info,warning,error
 openhome device can be specified by either giving a name or uuid. If name is given OHcli first searches `OHsentinel.conf` if it can resolve uuid from config file (faster). If this fails devices is searched via UPNP M-SEARCH.
 ### unit
 Unit is a shortcut of the UPNP service the command is send to. They are derived from openhome documentation. Service name are as follows: `urn:av-openhome-org:service:Unit:{Version}`.
-Please note special unit `Custom`. Here are some useful commands predefined in OHcli that require several commands send to openhome device. Especially there is a facility included to parse DIDL-Lite reponses of metadata received from openhome device.
+Please note special unit [Custom](https://github.com/humarf/OHsentinel/wiki/Custom-unit). Here are some useful commands predefined in OHcli that require several commands send to openhome device. Especially there is a facility included to parse DIDL-Lite reponses of metadata received from openhome device.
 ### command
 Any command openhome device supports can be send. If unsure what commands your device support use explore mode of OHcli to find out.
 ### input and output
