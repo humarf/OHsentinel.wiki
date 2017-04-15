@@ -49,13 +49,28 @@ Search mode searches your network for UPNP devices. Search can be restricted to 
 
 Synopsis for search mode is as follows:
 ```
-OHcli.py search [-h]  {product,sender,all} [-u UUID | -n NAME]
+OHcli.py [-h] search {product,sender,all} [-u UUID | -n NAME]
 ```
 
 Here are some examples:
 
-`OHcli.py search product -n myDS`
+- search for open product my DS: `OHcli.py search product -n myDS`
+- search for all openhome senders: `OHcli.py search sender`
+- search for all UPNP devices: `OHcli.py search all`
+## explore
+Explore browses an openhome device. It may also work on other UPNP devices (not tested). It fetches all attributes of the device. After that it parses all available services and lists provided actions and required parameters and related state variables. Last block lists all available state variables.
 
-`OHcli.py search sender`
-
-`OHcli.py search all`
+Here is synopsis for mode explore:
+```
+OHcli.py [-h] browse (-u UUID | -n NAME) [-t {product,sender,all}]
+```
+Output again uses tabulate. If it does not fit your screen change option maxcolumnwidth in `OHsentinel.conf`.
+## remote
+Mode remote is for passing a command string to a running OHsentinel.py instance. Synopsis is as follows:
+```
+OHcli.py [-h] remote -r REMOTECMD
+```
+REMOTECMD is a command string as in section [command](https://github.com/humarf/OHsentinel/wiki/OHcli#command) starting with mode command. Here is an example:
+```
+OHcli.py remote -r "command -n officeds Volume -c VolumeInc"
+```
