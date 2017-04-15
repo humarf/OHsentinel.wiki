@@ -8,9 +8,15 @@ Especially for smooth openhab integration OHsentinel can also register to openho
 
 Both python programs read configuration from [OHsentinel.conf](https://github.com/humarf/OHsentinel/wiki/OHsentinel.conf).
 ## installation
-OHsentinel comes without an installation script. Files need to be copied manually. You could also run it directly from cloned git repository - in this case just `/etc/OHsentinel.conf` needs to be created.
+OHsentinel comes without an installation script. Files need to be copied manually. You could also run it directly from cloned git repository - in this case just `OHsentinel.conf` that can be located in `/etc` or directly in cloned directory `OHsentinel` needs to be created.
 
 Copy `OHcli.py` and `OHsentinel.py` to `/usr/local/bin` or `/usr/bin`. Create `/etc/OHsentinel.conf`. `OHsentinel-dist.conf` can be used as template. Copy `OHcommons.py`, `OHcustoms.py`, `OHserver.py` and `OHssdp.py` to `/usr/local/share/OHsentinel` or `/usr/share/OHsentinel`. Location of xml and xsl files can be defined in `OHsentinel.conf`. I recommend to copy the folders `xml` and `xsl` either to `/usr/local/share/OHsentinel` or `/usr/share/OHsentinel`.
+
+Following python packages are required:
+- tabulate
+- lxml
+- logging
+- pyCurl
 ## OHcli
 [OHcli](https://github.com/humarf/OHsentinel/wiki/OHcli#ohcli) is a python program that offers several operating modes:
 
