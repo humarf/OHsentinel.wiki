@@ -1,6 +1,10 @@
 # OHcli
 ## summary
-OHcli.py provides a command line interface to openhome devices. It has four operating modes described in detail in the following chapters.
+OHcli.py provides a command line interface to openhome devices. It has four operating modes described in detail in the following chapters:
+- [command](https://github.com/humarf/OHsentinel/wiki/OHcli#command)
+- [search](https://github.com/humarf/OHsentinel/wiki/OHcli#search)
+- [explore](https://github.com/humarf/OHsentinel/wiki/OHcli#explore)
+- [remote](https://github.com/humarf/OHsentinel/wiki/OHcli#remote)
 ## general parameters
 OHsentinel comes with a customizable logging facility. This is done by specifying parameters `-l`, `--log` and `--loglevel`.
 
@@ -16,7 +20,7 @@ Default loglevel is `warning` for OHcli.py. Can be modified by specifing `--logl
 Command mode allows to issue a command to an openhome device. Synopsis is as follows:
 
 ```
-OHcli.py [-l {file,screen,syslog,systemd}] 
+OHcli.py [-h] [-l {file,screen,syslog,systemd}] 
     [--loglevel {debug,info,warning,error,critical}]
     command (-u UUID | -n NAME) [-t {product,sender}]
     {Info,Playlist,Product,Radio,Receiver,Time,Volume,Sender,Custom}
@@ -35,3 +39,23 @@ Some commands require arguments. Must be specified as `Argumentname=Value`. If c
 - `OHcli.py -l syslog command -n myDS Playlist -c Play` sends command Play to device myDS sending logging data to syslog.
 - `OHcli.py command -n myDS Volume -c Volume -i Value=50` sets Volume to 50 for device myDS
 - `OHcli.py command -n myDS Product -c Product -o Room` return Value of node Room from response of command Product
+## search
+Search mode searches your network for UPNP devices. Search can be restricted to openhome products, openhome senders or all devices. If a name or uuid is specified it searches for this device only. Output is given using tabulate. If it does not fit your screen change option maxcolumnwidth in `OHsentinel.conf`. Following information is given:
+- uuid
+- friendly name
+- location of description.xml
+- baseURL
+- device type
+
+Synopsis for search mode is as follows:
+```
+OHcli.py search [-h]  {product,sender,all} [-u UUID | -n NAME]
+```
+
+Here are some examples:
+
+`OHcli.py search product -n myDS`
+
+`OHcli.py search sender`
+
+`OHcli.py search all`
